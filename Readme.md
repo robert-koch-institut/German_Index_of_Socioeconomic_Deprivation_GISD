@@ -9,7 +9,7 @@ Dokumentation
 <br> 
 <br> 
 
-[**Niels Michalski**](https://orcid.org/0000-0002-5943-1361)&sup1;, [**Lola Omar Soliman**](https://orcid.org/0009-0001-6956-0132)&sup1;, [**Marvin Reis**](https://orcid.org/0000-0003-4551-5203)&sup1;, [**Fabian Tetzlaff**](https://orcid.org/0000-0001-6933-4162)&sup1;, [**Enno Nowossadeck**](https://orcid.org/0000-0002-8534-0463)&sup1;, & [**Jens Hoebel**](https://orcid.org/0000-0002-6623-1579)&sup1;
+[**Niels Michalski**](https://orcid.org/0000-0002-5943-1361)&sup1;, [**Lola Omar Soliman**](https://orcid.org/0009-0001-6956-0132)&sup1;, [**Marvin Reis**](https://orcid.org/0000-0003-4551-5203)&sup1;, [**Fabian Tetzlaff**](https://orcid.org/0000-0001-6933-4162)&sup1;, [**Enno Nowossadeck**](https://orcid.org/0000-0002-8534-0463)&sup1; (Projektkoordination), & [**Jens Hoebel**](https://orcid.org/0000-0002-6623-1579)&sup1; (Projektleitung)
 
 <br> 
 
@@ -69,7 +69,7 @@ Die Begleitpublikation zur Ursprungsversion des GISD findet sich hier:
 ### Administrative und organisatorische Angaben
 
 Der "German Index of Socioeconomic Deprivation (GISD)" dient im Rahmen der epidemiologischen Forschung und Gesundheitsberichterstattung am Robert Koch-Institut zur Bearbeitung der Themenschwerpunkte [regionale Unterschiede in der Gesundheit](https://www.rki.de/DE/Themen/Gesundheit-und-Gesellschaft/Gesundheitliche-Einflussfaktoren-A-Z/R/Regionale-Unterschiede/Regionale_Unterschiede_inhalt.html) und [soziale Ungleichheit der Gesundheitschancen und Erkrankungsrisiken](https://www.rki.de/DE/Themen/Gesundheit-und-Gesellschaft/Sozialer-Status/Sozialer_Status_Ungleichheit_inhalt.html).  
-Die Federführung der Entwicklung, Betreuung und Primäranwendung liegt im [Fachgebiet 28 | Sozialen Determinanten der Gesundheit](https://www.rki.de/DE/Institut/Organisation/Abteilungen/Abteilung-2/FG28/fg28_org.html). Autor:innen des aktuellen Datensatzes sind [Niels Michalski](https://orcid.org/0000-0002-5943-1361) und [Lola Omar Soliman](https://orcid.org/0009-0001-6956-0132). Die Projektleitung liegt bei [Jens Hoebel](https://orcid.org/0000-0002-6623-1579). Die [Ursprungsversion des GISD](https://doi.org/10.7802/1460)  wurde von [Lars E. Kroll](https://www.zi.de/das-zi/das-institut-auf-einen-blick/mitarbeitende/detailansicht/lars-e-kroll) erstellt. Aktualisierungen und Revisionen des GISD erscheinen in regelmäßigen Abständen. Fragen zur Generierung und Verwendung des GISD können an [GISD@rki.de](mailto:GISD@rki.de) gerichtet werden.   
+Die Federführung der Entwicklung, Betreuung und Primäranwendung liegt im [Fachgebiet 28 | Sozialen Determinanten der Gesundheit](https://www.rki.de/DE/Institut/Organisation/Abteilungen/Abteilung-2/FG28/fg28_org.html). Autor:innen des aktuellen Datensatzes sind [Niels Michalski](https://orcid.org/0000-0002-5943-1361) und [Lola Omar Soliman](https://orcid.org/0009-0001-6956-0132). Die Projektleitung liegt bei [Jens Hoebel](https://orcid.org/0000-0002-6623-1579) und die Projektkoordination bei [Enno Nowossadeck](https://orcid.org/0000-0002-8534-0463). Die [Ursprungsversion des GISD](https://doi.org/10.7802/1460)  wurde von [Lars E. Kroll](https://www.zi.de/das-zi/das-institut-auf-einen-blick/mitarbeitende/detailansicht/lars-e-kroll) erstellt. Aktualisierungen und Revisionen des GISD erscheinen in regelmäßigen Abständen. Fragen zur Generierung und Verwendung des GISD können an [GISD@rki.de](mailto:GISD@rki.de) gerichtet werden.   
 
 Die Veröffentlichung der Daten, die Datenkuration sowie das Qualitätsmanagement der (Meta-)Daten erfolgt durch das Fachgebiet [MF 4 | Fach- und Forschungsdatenmanagement](https://www.rki.de/mf4). Fragen zum Datenmanagement können an das Open Data Team des Fachgebiets MF4 gerichtet werden [OpenData@rki.de](mailto:OpenData@rki.de).
 
@@ -117,7 +117,6 @@ Der Index greift im Wesentlichen auf die Indikatoren zurück, deren Auswahl in e
 
 *Quellen: [INKAR 2025](https://www.inkar.de/), [Statistik der Bundesagentur für Arbeit](https://statistik.arbeitsagentur.de/)*
   
-*GVB = Gemeindeverbände und verbandsfreie Gemeinden*  
 *SV = sozialversicherungspflichtig*  
   
 *\*Datenquelle: Für die Anteile der sozialversicherungspflichtig Beschäftigten ohne Abschluss und mit akademischem Abschluss wurden die Daten für die Jahre 2001 bis 2011 direkt über die [Statistik der Bundesagentur für Arbeit](https://statistik.arbeitsagentur.de/) bezogen. Alle weiteren Daten wurden von [INKAR](https://www.inkar.de/) bezogen.*  
@@ -143,7 +142,7 @@ Um die Informationen der Rohdaten als Zeitreihe verwenden zu können und für di
 
 ### Indexbildung 
 
-Die Bestimmung der Indexwerte erfolgt in drei Schritten. In einem ersten Schritt werden separate Hauptkomponentenanalysen für jede der drei Teildimension durchgeführt. Aus diesen werden in einem zweiten Schritt Werte für die Teildimensionen über das Faktor-Scoring-Verfahren generiert. In einem dritten Schritt werden die Werte für die Teildimensionen normalisiert und zum GISD-Score aufsummiert. Für die Hauptkomponentenanalysen werden die Daten der GISD-Indikatoren für die 20 aktuellsten Jahre (2004-2023) gepoolt. Dadurch kann neben der Variation zwischen den regionalen Einheiten auch die Variation über die Zeit genutzt werden, um die Zusammenhänge zwischen den Indikatoren zu bestimmen. Durch den Einschlussbeschränkung der Daten bis 2004 wird außerdem potenziellen Verzerrungen der Gewichte durch imputierte Werte vorgebeugt. Die Hauptkomponentenanalysen bestätigen für jede Teildimension eine eindimensionale Struktur. Die Faktorladungen, die als Korrelation der Indikatoren mit der Hauptkomponente gelesen werden können, erreichen zufriedenstellende bis gute Werte:
+Die Bestimmung der Indexwerte erfolgt in drei Schritten. In einem ersten Schritt werden separate Hauptkomponentenanalysen für jede der drei Teildimension durchgeführt. Aus diesen werden in einem zweiten Schritt Werte für die Teildimensionen über das Faktor-Scoring-Verfahren generiert. In einem dritten Schritt werden die Werte für die Teildimensionen normalisiert und zum GISD-Score aufsummiert. Für die Hauptkomponentenanalysen werden die Daten der GISD-Indikatoren für die 20 aktuellsten Jahre (2004-2023) gepoolt. Dadurch kann neben der Variation zwischen den regionalen Einheiten auch die Variation über die Zeit genutzt werden, um die Zusammenhänge zwischen den Indikatoren zu bestimmen. Durch die Einschlussbeschränkung der Daten bis 2004 wird außerdem potenziellen Verzerrungen der Gewichte durch imputierte Werte vorgebeugt. Die Hauptkomponentenanalysen bestätigen für jede Teildimension eine eindimensionale Struktur. Die Faktorladungen, die als Korrelation der Indikatoren mit der Hauptkomponente gelesen werden können, erreichen zufriedenstellende bis gute Werte:
 
 
 |Indikator                                         |Dimension   | Faktorladung| Anteil am Teilscore| Anteil am GISD|
@@ -171,16 +170,16 @@ Zu beachten ist, dass die jahresweise Normierung der Scores Folgen für die Inte
 
 ## Datenbereitstellung
 
-Mit dem aktuellen GISD release 2026 v0.1 wurde die Datenbereitstellung im Repositorium geändert. 
+Mit dem aktuellen GISD Release 2026 v0.1 wurde die Datenbereitstellung im Repositorium geändert. 
 Die Daten werden im ".tsv"- und ".xlsx"-Format bereitgestellt. 
-Die Datei [00_GISD_Bund.xlsx](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Release_aktuell/00_GISD_Bund.xlsx) enthält die GISD-Scores für die regionalen Einheiten bezogen auf das gesamte Bundesgebiet. Die jeweilige regionale Ebene kann über die Mappen (bzw. Sheets) der .xlsx-Datei gewählt werden. Analog dazu enhält die Datei [GISD_Bund.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bund.tsv) die GISD-Scores für alle regionalen Einheiten bezogen auf das gesamte Bundesgebiet. Die Variable region_type gibt die regionale Ebene wieder und muss als Filter verwendet werden. 
+Die Datei [00_GISD_Bund.xlsx](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Release_aktuell/00_GISD_Bund.xlsx) enthält die GISD-Scores für die regionalen Einheiten bezogen auf das gesamte Bundesgebiet. Die jeweilige regionale Ebene kann über die Mappen (bzw. Sheets) der .xlsx-Datei gewählt werden. Analog dazu enhält die Datei [GISD_Bund.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bund.tsv) die GISD-Scores für alle regionalen Einheiten bezogen auf das gesamte Bundesgebiet. Die Variable `region_type` gibt die regionale Ebene wieder und muss als Filter verwendet werden. 
 
 In den Dateien mit Referenz Bundesland ([GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) oder `{XX}_GISD_{Bundesland}.xlsx`) sind die GISD-Daten bezogen auf die jeweiligen Bundesländer abgelegt mit Ausnahme der Stadtstaaten Bremen, Hamburg und Berlin. Innerhalb der Stadtstaaten kann bisher nicht regional differenziert werden. In diesen Dateien sind die GISD-Werte auf die regionalen Einheiten aus den jeweiligen Bundesländern beschränkt. Die GISD-Scores sind min-max-normalisiert, so dass die regionalen Einheit mit der niedrigsten sozioökonomischen Deprivation im jeweiligen Bundesland einen GISD-Score von 0 aufweist und die regionalen Einheit mit der höchsten sozioökonomischen Deprivation einen GISD-Wert von 1. Auch die Variablen zu den GISD-Quintilen, GISD-Dezilen und GISD-Kategorien sind hier auf die Auswahl der regionalen Einheit im Bundesland bezogen. Innerhalb der bundeslandspezifischen Dateien wird wird in separaten Mappen (`{XX}_GISD_{Bundesland}.xlsx`) oder über die Filtervariable `region_type` ([GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv)) zwischen den regionalen Ebenen (Gemeinde, Kreis) unterschieden. 
 
 Das aktuelle Release entspricht der Version [GISD Release 2026 v0.1](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/GISD_Release_aktuell). Frühere Versionen finden sich im [Archiv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Archiv/).
 
 >[!Important]
-> Die Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) enthält GISD-Scores, die in Bezug auf das jeweilige Bundesland min-max-normalisiert sind. Für den Vergleich innerhalb eines Bundesland muss in der Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) nach Bundesland und `region_type` gefiltert werden.  Die GISD-Scores dieser Datei sind zwischen Bundesländern nicht vergleichbar. 
+> Die Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) enthält GISD-Scores, die in Bezug auf das jeweilige Bundesland min-max-normalisiert sind. Für den Vergleich innerhalb eines Bundesland muss in der Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) nach Bundesland und `region_type` gefiltert werden. Die GISD-Scores dieser Datei sind zwischen Bundesländern nicht vergleichbar. 
 > Für Vergleiche von GISD-Scores aus unterschiedlichen Bundesländern muss die Datei [GISD_Bund.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bund.tsv) verwendet werden.
 
 ### Variablen und Variablenausprägungen
@@ -197,9 +196,9 @@ Die Datensätze enthalten folgende Merkmale:
 #### Variablenausprägungen auf Bundesebene
 <!-- DATA_SCHEMA_SPECIFICATION_START: {"id": "GISD_Bund", "lang": "de"} -->
 
-Die Datei [GISD_Bund.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bund.tsv) enthält die in der folgenden Tabelle abgebildeten Variablen und deren Ausprägungen. Ein maschinenlesbares Datenschema ist im [Data Package Standard](https://datapackage.org/) in [tableschema_GISD_Bund.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bund.json) hinterlegt:
+Die Datei [GISD_Bund.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bund.tsv) enthält die in der folgenden Tabelle abgebildeten Variablen und deren Ausprägungen. Ein maschinenlesbares Datenschema ist im [Data Package Standard](https://datapackage.org/) in [tableschema_GISD_Bund.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bund.json) hinterlegt:  
 
-> [tableschema_GISD_Bund.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bund.json)
+> [tableschema_GISD_Bund.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bund.json)  
 
 <!-- DATA_SCHEMA_TABLE_START -->
 | Variable    | Typ     | Ausprägungen                                                                            | Beschreibung                                                                                                                                                                                                                                                               |
@@ -220,9 +219,9 @@ Die Datei [GISD_Bund.tsv](https://github.com/robert-koch-institut/German_Index_o
 #### Variablenausprägungen auf Länderebene
 <!-- DATA_SCHEMA_SPECIFICATION_START: {"id": "GISD_Bundesland", "lang": "de"} -->
 
-Die Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) enthält die in der folgenden Tabelle abgebildeten Variablen und deren Ausprägungen. Ein maschinenlesbares Datenschema ist im [Data Package Standard](https://datapackage.org/) in [tableschema_GISD_Bundesland.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bundesland.json) hinterlegt:
+Die Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/GISD_Bundesland.tsv) enthält die in der folgenden Tabelle abgebildeten Variablen und deren Ausprägungen. Ein maschinenlesbares Datenschema ist im [Data Package Standard](https://datapackage.org/) in [tableschema_GISD_Bundesland.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bundesland.json) hinterlegt:  
 
-> [tableschema_GISD_Bundesland.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bundesland.json)
+> [tableschema_GISD_Bundesland.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/schemas/tableschema_GISD_Bundesland.json)  
 
 <!-- DATA_SCHEMA_TABLE_START -->
 | Variable      | Typ     | Ausprägungen                                                                                                                           | Beschreibung                                                                                                                                                                                                                                                                       |
@@ -243,27 +242,31 @@ Die Datei [GISD_Bundesland.tsv](https://github.com/robert-koch-institut/German_I
 
 ### Formatierung der Daten
 
-Die Daten sind im Datensatz als kommaseparierte `.tsv`-Datei enthalten. Der verwendete Zeichensatz der .tsv-Datei ist UTF-8. Trennzeichen der einzelnen Werte ist ein Komma `\t`.   
+Die Daten sind im Datensatz als tab-separierte `.tsv`-Datei enthalten. Der verwendete Zeichensatz der .tsv-Datei ist UTF-8. Trennzeichen der einzelnen Werte ist ein Tabulatorzeichen `\t`.   
 
 * Zeichensatz: `UTF-8`  
 * Datumsformat: `ISO8601`  
 * Trennzeichen: `\t`  
 
+Zusätzlich werden die Daten im Excel-Format `.xlsx` angeboten.  
+
 
 ### Kontextmaterialien  
 
-Für die Reproduzierbarkeit werden die Rohdaten aus der INKAR-Datenbank und die Syntax zur Generierung des GISD als Kontexmaterialien zur Verfügung gestellt. 
+Für die Reproduzierbarkeit werden die Rohdaten aus der INKAR-Datenbank und die Syntax zur Generierung des GISD als Kontexmaterialien zur Verfügung gestellt.  
 
-> [Kontextmaterialien/Rohdaten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Rohdaten/)    
-> [Kontextmaterialien/Syntax/](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Syntax/GISD_Generate_Release.R)  
+> [Kontextmaterialien/Rohdaten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Rohdaten/)  
+> [Kontextmaterialien/Syntax](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Syntax/GISD_Generate_Release.R)  
 
-Im Repositorium werden außerdem frühere Versionen (Releases) für Replikationszwecke zum Download angeboten. 
+Im Repositorium werden außerdem frühere Versionen (Releases) für Replikationszwecke zum Download angeboten.  
 
 > [Archiv](Archiv/)  
 
 
 ## Updates und Bugfixes
-Aktualisierung & Bugfixes in der Version 2026-05-18:
+
+Aktualisierung in der Version 2026-05-18:
+
 * Die Aktualisierung führt eine neue GISD-Version GISD_Release_2026_v0.1 ein. Die Version enthält Daten bis 2023. Für zwei Indikatoren wurden für das Jahr 2023 keine Rohdaten aus der INKAR-Datenbank verwendet, weil diese noch nicht bereitstanden. Die Rohdaten für die Indikatoren Haushaltseinkommen und Bruttoverdienst wurden stattdessen direkt aus der Primärquelle (Volkswirtschaftliche Gesamtrechnung - VGR) bezogen. Um die leichten Abweichungen, die sich aus dem Vergleich der VGR-Rohdaten mit den INKAR-Daten der Vorjahre ergaben zu berücksichten, wurden die Werte für 2023 aus der VGR mittels regressionsbasierter Imputation auf die Skala von INKAR kalibriert. 
 * GISD_Release_2026_v0.1 ersetzt die GISD-Version GISD_Release_2025_v1.0 als aktuelles Release. GISD_Release_2025_v1.0 wird dem Archiv hinzugefügt.
 * Entsprechend wurden auch die [Syntax](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Syntax/GISD_Generate_Release.R) zur Replikation der GISD Generierung und die [Rohdaten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Rohdaten/) aktualisiert.
@@ -272,36 +275,34 @@ Aktualisierung & Bugfixes in der Version 2026-05-18:
 * Seit GISD_Release_2026_v0.1 stehen die Rohdaten für den Indikator "Einkommensteuer" auf Gemeindeebene statt auf Gemeindeverbandsebene für die gesamte Zeitreihe zu Verfügung, wodurch eine höhere Auflösung erreicht wird.
 * Die Ost-West-Korrektur des Indikators "Beschäftigte ohne Abschluss" wurde so angepasst, dass sie nun über die Beobachtungsjahre variiert.
 * Die in der letzten Aktualisierung eingeführten Glättungen von Ausreißern, die eine Harmonisierung der Zeitreihen in den Daten zum Ziel hatten, werden nicht mehr für die bereits aggregierten  Dimensionen vorgenommen, sondern erfolgen nun als Ausreißerkorrektur auf Ebene der Rohdaten. 
-* In den letzten Aktualisierungen gab es leichte Unterschiede zwischen dem Gebietsstand der Postleitzahlbereiche und dem Gebietsstand der Gemeinden. Im aktuellem Release beziehen sich beide Gebietsstände auf den 31.12.2023.
-* Mit dem GISD_Release_2026_v0.1 wurden neue Dateiformate und Datenstrukturen eingeführt. Das Datenformat `.csv` wird durch das Datenformat `.tsv` ersetzt. Auf das Stata-Datenformat wird verzichtet. Dafür werden die Daten nun auch im Excel-Format`.xlsx` bereitgestellt. Die neuen Datenstrukturen werden im Kapitel [Datenformate](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Readme.md#Datenbereitstellung) und [im Kapitel Variablen und Variablenausprägungen](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Readme.md#Variablen-und-Variablenauspr%C3%A4gungen) beschrieben. 
-* Mit dem GISD_Release_2026_v0.1 enthalten die bundeslandspezifischen Daten GISD-Werte für die Gemeinde und Kreisebene. Die Gemeindeverbandsebene (GVB) entfällt. Die bundeslandspezifischen Daten enthalten nun außerdem GISD-Dezile, GISD-Quintile und GISD-Kategorien.
+* In den letzten Aktualisierungen gab es leichte Unterschiede zwischen dem Gebietsstand der Postleitzahlbereiche und dem Gebietsstand der Gemeinden. Im aktuellen Release beziehen sich beide Gebietsstände auf den 31.12.2023.
+* Mit dem GISD_Release_2026_v0.1 wurden neue Dateiformate und Datenstrukturen eingeführt. Das Datenformat `.csv` wird durch das Datenformat `.tsv` ersetzt. Auf das Stata-Datenformat wird verzichtet. Dafür werden die Daten nun auch im Excel-Format`.xlsx` bereitgestellt. Die neuen Datenstrukturen werden im Kapitel [Formatierung der Daten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Readme.md#formatierung-der-daten) und im Kapitel [Variablen und Variablenausprägungen](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Readme.md#Variablen-und-Variablenauspr%C3%A4gungen) beschrieben. 
+* Mit dem GISD_Release_2026_v0.1 enthalten die bundeslandspezifischen Daten GISD-Werte für die Gemeinde und Kreisebene. Die Gemeindeverbandsebene (GVB) entfällt. Die bundeslandspezifischen Daten enthalten nun außerdem GISD-Dezile, GISD-Quintile und GISD-Kategorien.  
 
 
-Aktualisierung & Bugfixes in der Version 2025-01-31:
-
+Aktualisierung in der Version 2025-01-31:
 
 * Die Aktualisierung führt eine neue GISD-Version GISD_Release_2025_v1.0 ein. 
-* GISD_Release_2025_v1.0 ersetzt die GISD-Version GISD_Release_2022_v1.1 als aktuelles Release. GISD_Release_2022_v1.1 wird dem Archiv hinzugefügt.
+* GISD_Release_2025_v1.0 ersetzt die GISD-Version GISD_Release_2022_v1.1 als aktuelles Release. GISD_Release_2022_v1.1 wird dem [Archiv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Archiv) hinzugefügt.
 * GISD_Release_2025_v1.0 enthält nun GISD-Scores für die Jahre bis 2021. Im Zuge der Generierung wurden auch die Werte aller weiteren Jahre revidiert. 
 * Die GISD-Scores im GISD_Release_2025_v1.0 differenzieren nun auf Gemeindeebene innerhalb von Gemeindeverbänden.
 * GISD_Release_2025_v1.0 nimmt Glättungen von Ausreißern bei den Teildimensionen Beschäftigung und Einkommen vor, die bisher zu Brüchen in den Zeitreihen für die Teildimensionen und für den GISD geführt haben.
 * Die Teilscores werden nun jahresweise normiert, bevor sie zum GISD-Score aufsummiert werden. Dadurch wird die Gleichgewichtung der Teildimensionen abgesichert.
 * Die Zuordnung der Werte zu Postleitzahlbereichen wurde erneuert und verwendet nun amtliche PLZ-Daten. 
-* Neben der Revision der GISD-Scores in GISD_Release_2025_v1.0 wird auch GISD_Release_2022_v1.1 fortgeführt und um die Jahre 2020 und 2021 ergänzt. Die Fortschreibung der GISD_Release_2022_v1.1 findet sich in der Version [GISD_Release_2022_v1.2_Fortschreibung](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Archiv). Sie wendet die Gewichtung der Indikatoren und den Gebietsstand (31.12.2019) aus der GISD-Version GISD_Release_2022_v1.1 auf die Rohdaten der Jahre 2020 und 2021 an.
+* Neben der Revision der GISD-Scores in GISD_Release_2025_v1.0 wird auch GISD_Release_2022_v1.1 fortgeführt und um die Jahre 2020 und 2021 ergänzt. Die Fortschreibung der GISD_Release_2022_v1.1 findet sich in der Version [GISD_Release_2022_v1.2_Fortschreibung](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Archiv). Sie wendet die Gewichtung der Indikatoren und den Gebietsstand (31.12.2019) aus der GISD-Version GISD_Release_2022_v1.1 auf die Rohdaten der Jahre 2020 und 2021 an.  
 
 
-Ergänzung & Bugfix in der Version vom 03.01.2024:
+Aktualisierung in der Version 2024-01-03:
 
 * Dem Archiv wurde die Version GISD_Release_2022_v1.1 hinzugefügt
 * Bei der Generierung der GISD-Scores für die Postleitzahlebene blieben Postleitzahlen aus dem Kreis Göttingen unberücksichtigt. Die fehlenden Werte wurden eingefügt.
 * Die [Syntax](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Syntax/GISD_Generate_Release.R) zur Replikation der GISD Generierung wurde überarbeitet
-* Die [Rohdaten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Rohdaten/) sind nun vollständig verfügbar. In den früheren Versionen waren die Zeitreihen der Rohdaten für die Indikatoren Beschäftigte ohne Abschluss und Beschäftigte mit akademischem Abschluss wegen unklarer Berechtigung der Weitergabe der Daten nicht vollständig.    
+* Die [Rohdaten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Kontextmaterialien/Rohdaten/) sind nun vollständig verfügbar. In den früheren Versionen waren die Zeitreihen der Rohdaten für die Indikatoren Beschäftigte ohne Abschluss und Beschäftigte mit akademischem Abschluss wegen unklarer Berechtigung der Weitergabe der Daten nicht vollständig.  
 
 
-Ergänzung in der Version vom 26.5.2023: 
+Aktualisierung in der Version 2023-05-26: 
 
-* Dem Archiv wurde die Version GISD_Release_2022_v0.1 hinzugefügt
-
+* Dem [Archiv](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Archiv) wurde die Version GISD_Release_2022_v0.1 hinzugefügt  
 
 <!-- FOOTER_START: {"lang": "de"} -->
 
@@ -309,9 +310,9 @@ Ergänzung in der Version vom 26.5.2023:
 
 Zur Erhöhung der Auffindbarkeit sind die bereitgestellten Daten mit Metadaten beschrieben. Über GitHub Actions werden Metadaten an die entsprechenden Plattformen verteilt. Für jede Plattform existiert eine spezifische Metadatendatei, diese sind im Metadatenordner hinterlegt:  
 
-> [Metadaten/](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Metadaten/) 
+> [Metadaten](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/tree/main/Metadaten/)  
 
-Versionierung und DOI-Vergabe erfolgt über [Zenodo.org](https://zenodo.org). Die für den Import in Zenodo bereitgestellten Metadaten sind in der [zenodo.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/zenodo.json) hinterlegt. Die Dokumentation der einzelnen Metadatenvariablen ist unter [https://developers.zenodo.org/#representation](https://developers.zenodo.org/#representation) nachlesbar.
+Versionierung und DOI-Vergabe erfolgt über [Zenodo.org](https://zenodo.org). Die für den Import in Zenodo bereitgestellten Metadaten sind in der [zenodo.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/zenodo.json) hinterlegt. Die Dokumentation der einzelnen Metadatenvariablen ist unter [https://developers.zenodo.org/#representation](https://developers.zenodo.org/#representation) nachlesbar.  
  
 > [Metadaten/zenodo.json](https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD/blob/main/Metadaten/zenodo.json)  
 
